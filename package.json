@@ -1,0 +1,10 @@
+{
+  "name": "nxlog-agent-telemetry-proof",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/buildProof.mjs",
+    "test": "node test/proof.test.mjs"
+  }
+}
